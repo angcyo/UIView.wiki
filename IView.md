@@ -4,6 +4,8 @@
 
 提供了, 启动动画,退出动画, 控制下层IView的伴随动画. 等,界面控制功能.
 
+唯一实现类 [UILayoutImpl](https://github.com/angcyo/UIView/wiki/UIIViewImpl)
+
 ```java
 public interface IView {
 
