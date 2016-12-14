@@ -2,7 +2,7 @@
 
 用来管理IView, 提供IView的生命周期.
 
-唯一实现类 '[UILayoutImpl](https://github.com/angcyo/UIView/wiki/UILayoutImpl)'
+唯一实现类 [UILayoutImpl](https://github.com/angcyo/UIView/wiki/UILayoutImpl)
 
 ```java
 public interface ILayout {
